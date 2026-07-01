@@ -6,13 +6,13 @@ I'm exploring the world of AI agents and intelligent systems. I build tools, stu
 
 ---
 
-## 🆕 Latest: Agent Harness Journey
+## 🔥 Open Source Contributions
 
-I'm documenting my journey learning and building with AI agent frameworks. Started with `Agents` — my own experiment harnessing agent capabilities — and expanding into the broader ecosystem.
+I actively contribute PRs to projects I believe in. Here are my recent contributions:
 
-🤖 [**Agents**](https://github.com/shanghai-Jerry/Agents) — My agent harness experiment, learning by doing
+🧠 [**WeKnora**](https://github.com/Tencent/WeKnora) — LLM-powered framework for deep document understanding, semantic retrieval, and context-aware answers using RAG paradigm *(contributed PR)*
 
-🔧 [**QwenPaw-Plugins**](https://github.com/shanghai-Jerry/QwenPaw-Plugins) — Third-party plugins for QwenPaw (MySQL queries, etc.)
+🤖 [**trpc-agent-go**](https://github.com/trpc-group/trpc-agent-go) — A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability *(contributed PR)*
 
 ---
 
@@ -39,7 +39,7 @@ Projects I'm exploring and learning from — the future of autonomous AI.
 | Project | Description |
 |---------|-------------|
 | [QwenPaw](https://github.com/shanghai-Jerry/QwenPaw) | Personal AI assistant, easy to deploy on your own machine |
-| [trpc-agent-go](https://github.com/shanghai-Jerry/trpc-agent-go) | Go framework for production agent systems with graph workflows |
+| [trpc-agent-go](https://github.com/shanghai-Jerry/trpc-agent-go) 🔥 | Go framework for production agent systems with graph workflows *(PR contributor)* |
 | [deepagents](https://github.com/shanghai-Jerry/deepagents) | Agent harness with LangChain & LangGraph, planning tools included |
 | [ClawTeam](https://github.com/shanghai-Jerry/ClawTeam) | Agent swarm intelligence — one command, full automation |
 | [hermes-agent](https://github.com/shanghai-Jerry/hermes-agent) | The agent that grows with you |
@@ -76,7 +76,7 @@ Platforms and tools for building AI-powered applications.
 | [dify](https://github.com/shanghai-Jerry/dify) | Production-ready agentic workflow platform |
 | [DB-GPT](https://github.com/shanghai-Jerry/DB-GPT) | Agentic AI data assistant |
 | [ragflow](https://github.com/shanghai-Jerry/ragflow) | Leading open-source RAG engine |
-| [WeKnora](https://github.com/shanghai-Jerry/WeKnora) | LLM-powered document understanding & semantic retrieval |
+| [WeKnora](https://github.com/shanghai-Jerry/WeKnora) 🔥 | LLM-powered document understanding & semantic retrieval *(PR contributor)* |
 | [DrDD](https://github.com/shanghai-Jerry/DrDD) | Document Reader for Due Diligence |
 | [qmd](https://github.com/shanghai-Jerry/qmd) | Mini CLI search engine for docs & knowledge bases |
 | [llm-wiki-skill](https://github.com/shanghai-Jerry/llm-wiki-skill) | Personal knowledge base builder skill |

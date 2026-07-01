@@ -6,13 +6,13 @@
 
 ---
 
-## 🆕 最新动态：Agent 实践之旅
+## 🔥 开源贡献
 
-我正在记录学习和构建 AI Agent 框架的旅程。从 `Agents` 开始 —— 我自己的实验项目，通过实践来学习。
+我积极参与看好的开源项目，以下是近期提交的 PR：
 
-🤖 [**Agents**](https://github.com/shanghai-Jerry/Agents) — 我的 Agent 实验项目，边做边学
+🧠 [**WeKnora**](https://github.com/Tencent/WeKnora) — LLM 驱动的文档理解与语义检索框架，基于 RAG 范式提供上下文感知回答 *(已贡献 PR)*
 
-🔧 [**QwenPaw-Plugins**](https://github.com/shanghai-Jerry/QwenPaw-Plugins) — QwenPaw 第三方插件集合（MySQL 查询等）
+🤖 [**trpc-agent-go**](https://github.com/trpc-group/trpc-agent-go) — Go 生产级 Agent 框架，支持图工作流、工具、记忆、A2A、AG-UI、MCP、评估和可观测性 *(已贡献 PR)*
 
 ---
 
@@ -39,7 +39,7 @@
 | 项目 | 说明 |
 |------|------|
 | [QwenPaw](https://github.com/shanghai-Jerry/QwenPaw) | 个人 AI 助手，轻松部署在本地或云端 |
-| [trpc-agent-go](https://github.com/shanghai-Jerry/trpc-agent-go) | Go 生产级 Agent 框架，支持图工作流 |
+| [trpc-agent-go](https://github.com/shanghai-Jerry/trpc-agent-go) 🔥 | Go 生产级 Agent 框架，支持图工作流 *(PR 贡献者)* |
 | [deepagents](https://github.com/shanghai-Jerry/deepagents) | 基于 LangChain & LangGraph 的 Agent 框架 |
 | [ClawTeam](https://github.com/shanghai-Jerry/ClawTeam) | Agent 群体智能 —— 一条命令，全自动 |
 | [hermes-agent](https://github.com/shanghai-Jerry/hermes-agent) | 与你一起成长的 Agent |
@@ -76,7 +76,7 @@ Claude Code 生态的工具、指南和集成。
 | [dify](https://github.com/shanghai-Jerry/dify) | 生产级 Agentic 工作流平台 |
 | [DB-GPT](https://github.com/shanghai-Jerry/DB-GPT) | Agentic AI 数据助手 |
 | [ragflow](https://github.com/shanghai-Jerry/ragflow) | 领先的开源 RAG 引擎 |
-| [WeKnora](https://github.com/shanghai-Jerry/WeKnora) | LLM 驱动的文档理解与语义检索 |
+| [WeKnora](https://github.com/shanghai-Jerry/WeKnora) 🔥 | LLM 驱动的文档理解与语义检索 *(PR 贡献者)* |
 | [DrDD](https://github.com/shanghai-Jerry/DrDD) | 尽职调查文档阅读器 |
 | [qmd](https://github.com/shanghai-Jerry/qmd) | 文档和知识库的迷你 CLI 搜索引擎 |
 | [llm-wiki-skill](https://github.com/shanghai-Jerry/llm-wiki-skill) | 个人知识库构建 Skill |
